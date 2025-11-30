@@ -1,0 +1,84 @@
+{
+  "name": "Hungry Jaws",
+  "short_name": "Hungry Jaws",
+  "id": "com.ect.hungryjaws",
+  "description": "💰 Win Gift Cards or Cash Prizes — Turn Gaming into a Side Hustle!\nPlay skill-based games, climb the leaderboard, and earn real rewards — whether it's cash prizes in Sri Lanka or digital gift cards globally. Compete weekly, stay on top, and make your game time fun and rewarding.\n\n🎮 About the Game\nHungry Jaws is a fast-paced underwater survival game where you play as a fierce shark on a feeding frenzy! Swim through the ocean, devour smaller fish to stay alive, and avoid starvation. The longer you survive, the higher your score. How long can you keep the jaws hungry and alive?\n\n⚠️ Important Eligibility Notes\n🔹Players who are registered with ECT Games (www.europeancitytech.com/registration) with matching GDevelop Account's Usernames will accepted for the leaderboard and qualify for rewards.\n🔹Sri Lankan Players: Eligible for cash prizes.\n🔹International Players: Eligible for digital gift cards.\n🔹Players under 18 must have parental consent to participate.\n\n📢 Stay Informed & Play Fair\n🔹 Check our Events page to see which competitions are live or coming up next.\n🔹 New leaderboard rounds launch weekly — don’t miss your shot at winning!\n🔹 Review our updated Rules & Regulations page to ensure you're eligible for prizes.\n\n🧠 FAQs\nQ1: How do I qualify for rewards?\nYou must be registered in ECT Games (www.europeancitytech.com/registration) and your GDevelop Account's Username must match your ECT Games registration.\n\nQ2: Who can win cash prizes?\nOnly Sri Lankan players are eligible for cash rewards.\n\nQ3: What do international players receive?\nPlayers outside Sri Lanka are rewarded with digital gift cards.\n\nQ4: Can players under 18 years old join for the Events?\nYes, but only with parental consent.\n\n🕹️ Controls\nPC/Laptops: Arrow keys for Movement, and Left Shift key is for Boost\nMobile Devices: Joystick for Movement, Button for Boost\n\n💡 Play fair. Stay active. Win real prizes — only on ECT Games.",
+  "orientation": "landscape",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "black",
+  "categories": ["games", "entertainment"],
+  "icons": [{
+        "src": "94265190a2349474d9a58af497276d83898803695cea40a05791346de67c092a-ios-icon-20.png.png",
+        "sizes": "20x20"
+      },{
+        "src": "f3cda55ec17f2b287f5443e88d98f12c0d4926c52cbaddfa1aa493dec9ed62cd-ios-icon-29.png.png",
+        "sizes": "29x29"
+      },{
+        "src": "15daaaee76f3be0f41983a1014ce49b7991f142eb0fbf4c51f4da4014028d64a-android-icon-36.png.png",
+        "sizes": "36x36"
+      },{
+        "src": "e8ff75520790f85080eb780e3cc6a88611256d8647f96f54387019afa6f6c87d-ios-icon-40.png.png",
+        "sizes": "40x40"
+      },{
+        "src": "7fe1944bc63ddae31e674d10f6b6bf4185ffff6b450ac6aea059451c0681e713-android-icon-48.png.png",
+        "sizes": "48x48"
+      },{
+        "src": "5eb178b5e8950db2dfa5e65ae645b24f1c732b0ad9fce5398baa0ad16de51a02-ios-icon-50.png.png",
+        "sizes": "50x50"
+      },{
+        "src": "1b295790706c646515917ac24d99baf9d056bfe289101edab319a797e8a154b3-ios-icon-57.png.png",
+        "sizes": "57x57"
+      },{
+        "src": "170c11f28f87a0d9ca75716d683c754ad75fcab2eeb811cdd8692927d0631e98-ios-icon-58.png.png",
+        "sizes": "58x58"
+      },{
+        "src": "335d53dd473041b46adc2c8e70c977572ebbb1c8fb18bbaca3d66ead58b83bb8-ios-icon-60.png.png",
+        "sizes": "60x60"
+      },{
+        "src": "d3ab6fe8884c68a8f029aaa53b64d85b661b0a26e4e62ba851c9ffab1c6dd3bb-android-icon-72.png.png",
+        "sizes": "72x72"
+      },{
+        "src": "301dabc200e848ad96f6225dd28b05c2e5161cbd39b5c44d95022d9599b3596b-ios-icon-76.png.png",
+        "sizes": "76x76"
+      },{
+        "src": "02c03be0076e1f618ed76839e756b573a2790e79e4d6c9ebb20f7bd62c3f9e8f-ios-icon-80.png.png",
+        "sizes": "80x80"
+      },{
+        "src": "bf01265ba292e3a431f5809a5a806309e6f9707025c63d75fbb375b14d1a1a1d-ios-icon-87.png.png",
+        "sizes": "87x87"
+      },{
+        "src": "5e965c9ab78110bc1fcf3a07b2bb04dea1d5e1ab621af05e5ac0ddeba158473c-android-icon-96.png.png",
+        "sizes": "96x96"
+      },{
+        "src": "6c3ca53abccf8a4b20763202f952976e6d4e38e2cb870056c1d7afd2c4b5d646-ios-icon-100.png.png",
+        "sizes": "100x100"
+      },{
+        "src": "8d44af9e5826df4f0a1c85f21defb15ccac60f796790d4074d4ecc3594374c64-ios-icon-114.png.png",
+        "sizes": "114x114"
+      },{
+        "src": "1daf7f3e30902a52725214f10ffdb1309cc34774c2915ce3dd413116aafc82a2-ios-icon-120.png.png",
+        "sizes": "120x120"
+      },{
+        "src": "d24b864e08453549c4d0f83a4389107c027d58d9a53832002476569261f97eeb-android-icon-144.png.png",
+        "sizes": "144x144"
+      },{
+        "src": "100dc29ad771b9241075db5523e9994d8da9dd83c709be27af40568a10d46817-ios-icon-152.png.png",
+        "sizes": "152x152"
+      },{
+        "src": "0e68006c4fab14c4717809280024e1960365737b8c453b9c4f4f9e55d0b22750-ios-icon-167.png.png",
+        "sizes": "167x167"
+      },{
+        "src": "a53e599f82ed72e18b5e2a1cd0c3d66d6b53d730131e86d2f11cbf39c25f1abe-ios-icon-180.png.png",
+        "sizes": "180x180"
+      },{
+        "src": "6191a6c3611438cc884a5bc5bb50865bd41c906e0b535285868892905135e646-android-icon-192.png.png",
+        "sizes": "192x192"
+      },{
+        "src": "9c8011caaf570ca676e51a658e59b3719cb5dfb5d14c47b114fbea2af9c7c77a-desktop-icon-512.png.png",
+        "sizes": "512x512"
+      },{
+        "src": "b76ed3298275b196da3b5112360c6e872af898a34d614751295d44ad60fb1dc5-ios-icon-1024.png.png",
+        "sizes": "1024x1024"
+      }]
+}
